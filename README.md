@@ -13,47 +13,7 @@ Framer Motion - (Optional) For animations
 
 Vite - Build tool (if used)
 
-📁 Project Structure
-text
-expense-tracker/
-├── src/
-│   ├── components/
-│   │   ├── ExpenseForm/
-│   │   │   ├── ExpenseForm.jsx
-│   │   │   └── index.js
-│   │   ├── ExpenseList/
-│   │   │   ├── ExpenseList.jsx
-│   │   │   ├── ExpenseItem.jsx
-│   │   │   └── index.js
-│   │   ├── ExpenseSummary/
-│   │   │   ├── ExpenseSummary.jsx
-│   │   │   └── index.js
-│   │   ├── SearchBar/
-│   │   │   ├── SearchBar.jsx
-│   │   │   └── index.js
-│   │   ├── LoadingSpinner/
-│   │   │   ├── LoadingSpinner.jsx
-│   │   │   └── index.js
-│   │   └── ErrorMessage/
-│   │       ├── ErrorMessage.jsx
-│   │       └── index.js
-│   ├── hooks/
-│   │   ├── useExpenses.js
-│   │   └── index.js
-│   ├── utils/
-│   │   ├── categoryColors.js
-│   │   └── index.js
-│   ├── styles/
-│   │   └── animations.css
-│   ├── App.jsx
-│   ├── index.js
-│   └── index.css
-├── public/
-│   └── index.html
-├── package.json
-├── tailwind.config.js
-├── postcss.config.js
-└── README.md
+
 🏗️ Installation
 Prerequisites
 Node.js (v14 or higher)
