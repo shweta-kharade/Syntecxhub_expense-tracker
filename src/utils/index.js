@@ -1,0 +1,1 @@
+export { default as getCategoryColor } from './categoryColors';
